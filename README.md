@@ -1,8 +1,21 @@
 # VLESS Verified Servers
+## 📡 Основная подписка
 
-**Актуальный список проверенных конфигураций**
+<div align="center">
 
-[![Получить подписку](https://img.shields.io/badge/📥_ПОЛУЧИТЬ_ПОДПИСКУ-Download-2ea44f?style=for-the-badge)](https://raw.githubusercontent.com/Dublon666/vless-verifed-servers/refs/heads/main/verified_servers_latest.txt)
+**VLESS Verified Servers**
+
+<a href="https://raw.githubusercontent.com/Dublon666/vless-verifed-servers/refs/heads/main/verified_servers_latest.txt">
+  <img src="https://img.shields.io/badge/ОТКРЫТЬ_RAW_ПОДПИСКУ-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Открыть RAW подписку">
+</a>
+
+<br><br>
+
+**Ссылка для подключения:**
+
+```text
+https://raw.githubusercontent.com/Dublon666/vless-verifed-servers/refs/heads/main/verified_servers_latest.txt
+```
 
 </div>
 
